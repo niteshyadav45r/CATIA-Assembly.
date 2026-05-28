@@ -1,0 +1,58 @@
+✈️ Radial Engine Assembly - CATIA Project
+
+This repository contains 3D models, assembly files, and engineering drawings of the Radial Engine Assembly created using CATIA.
+The project includes detailed modeling of engine components, sub-assemblies, exploded views, and dimension-based mechanical drafting using standard engineering drawings.
+
+📌 Project Contents
+
+✔️ 3D Part Modeling
+✔️ Main Assembly Design
+✔️ Sub-Assembly Creation
+✔️ Exploded View Assembly
+✔️ Engineering Drawings
+✔️ Detailed Mechanical Components
+
+🛠️ Parts Information
+
+The assembly contains the following components:
+
+Part Name	Description
+Piston	Converts pressure into mechanical motion
+Articulated Rod	Connects piston with the master rod
+Master Rod	Main connecting rod for radial linkage
+Piston Pin	Connects piston and rod assembly
+Piston Pin Plug	Supports and locks piston pin
+Piston Rings	Used for sealing and compression
+Rod Bush Upper	Upper support bush
+Rod Bush Lower	Lower support bush
+Master Rod Bearing	Bearing support for rotational motion
+Link Pin	Mechanical linkage connector
+📷 Assembly Features
+Fully constrained radial engine assembly
+Exploded assembly representation
+Detailed sectional views
+Accurate dimension-based modeling
+Mechanical motion-oriented design
+Standard engineering drafting practices
+🎯 Software Used
+CATIA
+🚀 Skills Demonstrated
+Mechanical CAD Modeling
+Engine Assembly Design
+Technical Drafting
+Section View Creation
+Mechanical Component Detailing
+Engineering Drawing Interpretation
+📁 Repository Purpose
+
+This repository is created for:
+
+Mechanical engineering CAD practice
+CATIA assembly and drafting learning
+Portfolio and academic projects
+Engineering drawing reference
+Mechanical design improvement
+📚 Notes
+All components are modeled using the dimensions provided in the drawing sheets.
+The project is created for educational and practice purposes.
+Only CATIA part, assembly, and drawing files are uploaded in this repository.
